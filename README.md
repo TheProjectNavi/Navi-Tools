@@ -8,7 +8,7 @@ These are open-source tools, copied unchanged from the Longshot project's packag
 upstream sources by `builder/tools/make.sh` (in Navi's engine: `Navi/Navi-v4/builder/tools/`). Nothing here is from the
 game. Rust and glslang are not copied: Navi downloads them from their own projects (static.rust-lang.org, GitHub).
 
-## The files (release `tools-1`)
+## The files (in `tools/`)
 
 | Tool | System | What it is | Licence | Source |
 |---|---|---|---|---|
@@ -20,6 +20,6 @@ game. Rust and glslang are not copied: Navi downloads them from their own projec
 | llvm, llvm-ar | Linux | LLVM 23.1.5 built for x86 | Apache-2.0 with LLVM exception | github.com/llvm/llvm-project |
 | sysroot | Linux | Ubuntu 22.04 glibc 2.35 and GCC 13 runtime pieces | LGPL-2.1+ (glibc), GPL-3 with the GCC Runtime Library Exception | ubuntu.com, gcc.gnu.org |
 
-Each archive carries its tools' own licence files. The names are `<sha256>-<tool>.tar.zst`, as in `tools.lock`.
+Each archive carries its tools' own licence files. The names are `<sha256>-<tool>.tar.zst`, as in `tools.lock`; each is at `https://raw.githubusercontent.com/TheProjectNavi/Navi-Tools/main/tools/<name>`.
 
-When Navi's engine changes a tool in `tools.lock`, the new archive is added here in a new release and `tools.lock` names it.
+When Navi's engine changes a tool in `tools.lock`, the new archive is added to `tools/` (old ones stay, so older Navi versions still build) and `tools.lock` names it.
